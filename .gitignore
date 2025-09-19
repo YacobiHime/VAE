@@ -1,0 +1,19 @@
+# Environments
+.venv/
+.env
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Data and models
+data/
+output_model/
+model_*.pth
+model_*.txt
+*.lock
+
+# Python caches
+__pycache__/
+*.pyc
